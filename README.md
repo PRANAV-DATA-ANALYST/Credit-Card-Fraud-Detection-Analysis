@@ -1,4 +1,4 @@
-# Credit Card Fraud Detection — Professional Analytics Project
+# Credit Card Fraud Detection  Professional Analytics Project
 
 ## Important data note
 The included `credit_card_transactions_synthetic.csv` is **synthetic learning data**, generated for this project. It contains no real card numbers, personal information, or bank transactions. Do not describe the results as real-world bank performance. The target labels are simulated, so model metrics demonstrate a workflow, not production fraud-detection effectiveness.
@@ -42,7 +42,7 @@ Generated files are written to `outputs/`.
 2. Risk Patterns: fraud rate by merchant category, channel, hour and country.
 3. Model Monitoring: model comparison, precision/recall, threshold trade-off, flagged test transactions.
 
-## Responsible-use limitations
+## Responsible use limitations
 - This is a portfolio prototype, not a payment authorization or fraud-blocking system.
 - Human review is required before taking action on flagged transactions.
 - False positives can inconvenience legitimate customers; false negatives can miss fraud.
