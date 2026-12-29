@@ -1,0 +1,24 @@
+-- Power BI DAX measures. Rename table to Transactions after importing.
+Total Transactions = COUNTROWS(Transactions)
+
+Fraud Transactions =
+CALCULATE(COUNTROWS(Transactions), Transactions[is_fraud] = 1)
+
+Legitimate Transactions =
+CALCULATE(COUNTROWS(Transactions), Transactions[is_fraud] = 0)
+
+Fraud Rate % =
+DIVIDE([Fraud Transactions], [Total Transactions], 0) * 100
+
+Total Transaction Value = SUM(Transactions[amount])
+
+Fraud Transaction Value =
+CALCULATE(SUM(Transactions[amount]), Transactions[is_fraud] = 1)
+
+Average Transaction Amount = AVERAGE(Transactions[amount])
+
+Flagged Transactions =
+CALCULATE(COUNTROWS(Transactions), Transactions[review_status] = "Review")
+
+Average Fraud Probability =
+AVERAGE(Transactions[fraud_probability])
